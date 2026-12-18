@@ -1,5 +1,6 @@
 *
 !/.gitignore
+!/.antora-source-id
 !/package.json
 !/pnpm-lock.yaml
 !/LICENSE
