@@ -163,3 +163,31 @@ test('register also works with Antora 1-arg calling convention (register.call(co
   assert.equal(typeof events.contentClassified, 'function')
   assert.equal(typeof events.beforePublish, 'function')
 })
+
+test('parseChangelogEntries expands bare == YYYY-MM-DD headings with === subheadings', () => {
+  const sample = `= Org Changelog
+
+== 2026-12-12
+
+=== First milestone
+
+* Rolled out new theme.
+
+=== Second milestone
+
+* Updated search bar.
+`
+  const entries = parseChangelogEntries(sample, {
+    scope: 'org',
+    sourceId: 'home:org',
+    sourceTitle: 'Org-wide Changelog',
+    pageUrl: '/home/changelog/org/',
+  })
+  assert.equal(entries.length, 2)
+  assert.equal(entries[0].date, '2026-12-12')
+  assert.equal(entries[0].title, 'First milestone')
+  assert.equal(entries[0].anchor, '_first_milestone')
+  assert.equal(entries[0].summaryBullets[0], 'Rolled out new theme.')
+  assert.equal(entries[1].date, '2026-12-12')
+  assert.equal(entries[1].title, 'Second milestone')
+})
