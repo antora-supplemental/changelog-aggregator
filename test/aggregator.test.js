@@ -151,3 +151,15 @@ test('register is a clean no-op without opt-in and injects timeline + feed JSON 
   assert.equal(feed.entries.length, 2)
   assert.equal(feed.entries[0].date, '2026-12-18')
 })
+
+test('register also works with Antora 1-arg calling convention (register.call(context, payload))', () => {
+  const events = {}
+  const ctx = {
+    getLogger: () => ({ info () {}, warn () {} }),
+    on (ev, fn) { events[ev] = fn },
+  }
+  assert.equal(register.length, 2)
+  register.call(ctx, { config: {} })
+  assert.equal(typeof events.contentClassified, 'function')
+  assert.equal(typeof events.beforePublish, 'function')
+})

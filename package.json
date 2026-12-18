@@ -1,6 +1,6 @@
 {
   "name": "@antora-supplemental/changelog-aggregator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Antora extension: 4-scope changelog aggregator (org, site, component, satellite) with combined interactive timeline, satellite cross-links, and /changelog-feed.json",
   "main": "lib/index.js",
   "exports": {
