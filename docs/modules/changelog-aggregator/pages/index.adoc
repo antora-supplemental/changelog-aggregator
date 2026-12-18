@@ -1,0 +1,15 @@
+= Changelog Aggregator
+
+`@antora-supplemental/changelog-aggregator` separates org hubs into four explicit changelog scopes while synthesizing a single chronological combined timeline and machine-readable `/changelog-feed.json`:
+
+. **Org** (`:changelog-scope: org` / `home:ROOT:changelog/org.adoc`) — org-wide decisions, policies, renames, and cross-project milestones.
+. **Docs Site** (`:changelog-scope: site` / `home:ROOT:changelog/site.adoc`) — docs theme, Facto stack, link checks, and hub infrastructure changes.
+. **Project Components** (`:changelog-scope: component` / `<component>:changelog.adoc`) — per-project version and feature releases.
+. **Satellite Repositories** (`docs/satellites.yml`) — smaller repos or tools without their own Antora component, cross-linked between their docs section (`docsRef`) and their repo root `CHANGELOG.adoc`.
+
+== Activation
+
+The extension is bundled in `@antora-supplemental/facto-stack` and runs when either:
+
+* `<hostComponent>:ROOT:changelog.adoc` includes `// changelog-aggregator:insert` (or `:changelog-scope: hub`), or
+* `enabled: true` is configured explicitly in `antora-playbook.yml`.

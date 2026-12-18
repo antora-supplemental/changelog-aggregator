@@ -1,0 +1,50 @@
+{
+  "name": "@antora-supplemental/changelog-aggregator",
+  "version": "0.1.0",
+  "description": "Antora extension: 4-scope changelog aggregator (org, site, component, satellite) with combined interactive timeline, satellite cross-links, and /changelog-feed.json",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib/**/*",
+    "docs/**/*",
+    "README.adoc",
+    "CHANGELOG.adoc",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "antora",
+    "antora-extension",
+    "changelog",
+    "aggregator",
+    "satellites",
+    "facto-stack"
+  ],
+  "homepage": "https://github.com/antora-supplemental/changelog-aggregator",
+  "bugs": {
+    "url": "https://github.com/antora-supplemental/changelog-aggregator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antora-supplemental/changelog-aggregator.git"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@antora/site-generator": ">=3.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@antora/site-generator": {
+      "optional": true
+    }
+  }
+}

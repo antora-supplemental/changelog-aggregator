@@ -1,0 +1,8 @@
+= Changelog
+:changelog-scope: component
+
+== 2026-12-18 — Initial 4-scope changelog aggregator (v0.1.0)
+
+* Implemented 4-scope classification (`org`, `site`, `component`, `satellite`) across Antora pages and `satellites.yml`.
+* Added combined hub timeline generation with progressive-enhancement scope filter chips (`All`, `Org`, `Projects`, `Satellites`, `Docs Site`) at `// changelog-aggregator:insert`.
+* Emitted `/changelog-feed.json` during `beforePublish` for external dashboards and org homepages.

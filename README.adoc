@@ -1,0 +1,5 @@
+= @antora-supplemental/changelog-aggregator
+
+Antora site-generator extension that distinguishes **org-wide**, **docs-site**, **project component**, and **satellite repository** changelogs, injects an auto-aggregated combined timeline into the hub `changelog.adoc` page, and emits `/changelog-feed.json`.
+
+See xref:changelog-aggregator:index.adoc[] or link:docs/modules/changelog-aggregator/pages/index.adoc[docs/modules/changelog-aggregator/pages/index.adoc] for configuration and usage.

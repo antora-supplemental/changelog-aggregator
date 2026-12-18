@@ -1,0 +1,3 @@
+= Changelog
+
+Canonical changelog history lives in link:docs/modules/changelog-aggregator/pages/changelog.adoc[Antora Changelog] (and is published to the `antora-supplemental` docs hub).

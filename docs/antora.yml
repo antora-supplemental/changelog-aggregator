@@ -1,0 +1,5 @@
+name: changelog-aggregator
+title: Changelog Aggregator
+version: ~
+nav:
+  - modules/changelog-aggregator/nav.adoc

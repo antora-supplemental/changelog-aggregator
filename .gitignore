@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/package.json
+!/pnpm-lock.yaml
+!/LICENSE
+!/README.adoc
+!/CHANGELOG.adoc
+!/lib/
+!/lib/**
+!/test/
+!/test/**
+!/docs/
+!/docs/**
