@@ -12,3 +12,6 @@
 !/test/**
 !/docs/
 !/docs/**
+!.github/
+!.github/workflows/
+!.github/workflows/notify-docs-hub.yml
